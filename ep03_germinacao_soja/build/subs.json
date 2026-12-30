@@ -1,277 +1,277 @@
 [
 {
-"t0": 0.2,
-"t1": 1.2,
+"t0": 0.17,
+"t1": 1.26,
 "text": "Você sabia que uma"
 },
 {
-"t0": 1.2,
-"t1": 2.37,
+"t0": 1.26,
+"t1": 2.54,
 "text": "semente de soja passa"
 },
 {
-"t0": 2.37,
-"t1": 3.7,
+"t0": 2.54,
+"t1": 3.99,
 "text": "dias trabalhando debaixo"
 },
 {
-"t0": 3.7,
-"t1": 4.92,
+"t0": 3.99,
+"t1": 5.33,
 "text": "da terra antes de você"
 },
 {
-"t0": 4.92,
-"t1": 5.92,
+"t0": 5.33,
+"t1": 6.42,
 "text": "ver qualquer sinal"
 },
 {
-"t0": 5.92,
-"t1": 6.7,
+"t0": 6.42,
+"t1": 7.67,
 "text": "de vida?"
 },
 {
-"t0": 7.2,
-"t1": 9.01,
+"t0": 7.95,
+"t1": 9.4,
 "text": "Tudo começa com a água."
 },
 {
-"t0": 9.01,
-"t1": 10.63,
+"t0": 9.4,
+"t1": 10.95,
 "text": "A semente precisa absorver"
 },
 {
-"t0": 10.63,
-"t1": 11.75,
+"t0": 10.95,
+"t1": 12.02,
 "text": "cerca de metade do"
 },
 {
-"t0": 11.75,
-"t1": 13.43,
+"t0": 12.02,
+"t1": 13.62,
 "text": "próprio peso em água."
 },
 {
-"t0": 13.43,
-"t1": 14.43,
+"t0": 13.62,
+"t1": 14.54,
 "text": "Ela incha,"
 },
 {
-"t0": 14.43,
+"t0": 14.54,
 "t1": 15.62,
 "text": "o tegumento amolece"
 },
 {
 "t0": 15.62,
-"t1": 17.3,
+"t1": 17.57,
 "text": "e o embrião desperta."
 },
 {
-"t0": 17.8,
+"t0": 17.84,
 "t1": 18.92,
 "text": "Com a água,"
 },
 {
 "t0": 18.92,
-"t1": 20.23,
+"t1": 20.19,
 "text": "enzimas são ativadas"
 },
 {
-"t0": 20.23,
-"t1": 21.48,
+"t0": 20.19,
+"t1": 21.39,
 "text": "e começam a quebrar"
 },
 {
-"t0": 21.48,
-"t1": 23.06,
+"t0": 21.39,
+"t1": 22.91,
 "text": "as reservas de proteínas"
 },
 {
-"t0": 23.06,
-"t1": 24.37,
+"t0": 22.91,
+"t1": 24.18,
 "text": "e óleo guardadas nos"
 },
 {
-"t0": 24.37,
-"t1": 25.55,
+"t0": 24.18,
+"t1": 25.32,
 "text": "cotilédones."
 },
 {
-"t0": 25.55,
-"t1": 26.87,
+"t0": 25.32,
+"t1": 26.42,
 "text": "Essa é a energia que"
 },
 {
-"t0": 26.87,
-"t1": 29.1,
+"t0": 26.42,
+"t1": 28.7,
 "text": "vai alimentar o crescimento."
 },
 {
-"t0": 29.6,
-"t1": 31.16,
+"t0": 28.97,
+"t1": 30.35,
 "text": "Em um ou dois dias,"
 },
 {
-"t0": 31.16,
-"t1": 32.28,
+"t0": 30.35,
+"t1": 31.35,
 "text": "a radícula rompe o"
 },
 {
-"t0": 32.28,
-"t1": 33.28,
+"t0": 31.35,
+"t1": 32.23,
 "text": "tegumento."
 },
 {
-"t0": 33.28,
-"t1": 34.91,
+"t0": 32.23,
+"t1": 33.68,
 "text": "Ela é a primeira estrutura"
 },
 {
-"t0": 34.91,
-"t1": 36.97,
+"t0": 33.68,
+"t1": 35.52,
 "text": "a sair e cresce para baixo,"
 },
 {
-"t0": 36.97,
-"t1": 38.71,
+"t0": 35.52,
+"t1": 37.09,
 "text": "guiada pela gravidade,"
 },
 {
-"t0": 38.71,
-"t1": 40.15,
+"t0": 37.09,
+"t1": 38.769999999999996,
 "text": "em busca de água."
 },
 {
-"t0": 40.65,
-"t1": 41.43,
+"t0": 39.04,
+"t1": 39.75,
 "text": "Depois,"
 },
 {
-"t0": 41.43,
-"t1": 42.76,
+"t0": 39.75,
+"t1": 40.95,
 "text": "o hipocótilo se alonga"
 },
 {
-"t0": 42.76,
-"t1": 44.21,
+"t0": 40.95,
+"t1": 42.26,
 "text": "e forma um gancho."
 },
 {
-"t0": 44.21,
-"t1": 45.53,
+"t0": 42.26,
+"t1": 43.56,
 "text": "É ele que abre caminho"
 },
 {
-"t0": 45.53,
-"t1": 46.68,
+"t0": 43.56,
+"t1": 44.68,
 "text": "pelo solo e puxa os"
 },
 {
-"t0": 46.68,
-"t1": 47.95,
+"t0": 44.68,
+"t1": 45.92,
 "text": "cotilédones para fora"
 },
 {
-"t0": 47.95,
-"t1": 48.85,
+"t0": 45.92,
+"t1": 46.81,
 "text": "da terra,"
 },
 {
-"t0": 48.85,
-"t1": 49.94,
+"t0": 46.81,
+"t1": 47.87,
 "text": "protegendo a ponta"
 },
 {
-"t0": 49.94,
-"t1": 50.9,
+"t0": 47.87,
+"t1": 49.22,
 "text": "da planta."
 },
 {
-"t0": 51.4,
-"t1": 52.92,
+"t0": 49.49,
+"t1": 50.89,
 "text": "Em boas condições,"
 },
 {
-"t0": 52.92,
-"t1": 54.39,
+"t0": 50.89,
+"t1": 52.24,
 "text": "a plântula emerge entre"
 },
 {
-"t0": 54.39,
-"t1": 55.91,
+"t0": 52.24,
+"t1": 53.64,
 "text": "cinco e sete dias."
 },
 {
-"t0": 55.91,
-"t1": 57.82,
+"t0": 53.64,
+"t1": 55.51,
 "text": "Os cotilédones se abrem,"
 },
 {
-"t0": 57.82,
-"t1": 59.21,
+"t0": 55.51,
+"t1": 56.89,
 "text": "ficam verdes e começam"
 },
 {
-"t0": 59.21,
-"t1": 60.49,
+"t0": 56.89,
+"t1": 58.14,
 "text": "a fazer fotossíntese"
 },
 {
-"t0": 60.49,
-"t1": 62.07,
+"t0": 58.14,
+"t1": 59.7,
 "text": "até surgirem as primeiras"
 },
 {
-"t0": 62.07,
-"t1": 62.9,
+"t0": 59.7,
+"t1": 60.91,
 "text": "folhas."
 },
 {
-"t0": 63.4,
-"t1": 64.07,
+"t0": 61.18,
+"t1": 62.04,
 "text": "No campo,"
 },
 {
-"t0": 64.07,
-"t1": 64.69,
+"t0": 62.04,
+"t1": 62.83,
 "text": "umidade,"
 },
 {
-"t0": 64.69,
-"t1": 65.84,
+"t0": 62.83,
+"t1": 64.32,
 "text": "temperatura e profundidade"
 },
 {
-"t0": 65.84,
-"t1": 66.64,
+"t0": 64.32,
+"t1": 65.34,
 "text": "de plantio definem"
 },
 {
-"t0": 66.64,
-"t1": 67.44,
+"t0": 65.34,
+"t1": 66.37,
 "text": "esse começo."
 },
 {
-"t0": 67.44,
-"t1": 68.28,
+"t0": 66.37,
+"t1": 67.58,
 "text": "Emergência uniforme"
 },
 {
-"t0": 68.28,
-"t1": 69.08,
+"t0": 67.58,
+"t1": 68.72,
 "text": "é o primeiro passo"
 },
 {
-"t0": 69.08,
-"t1": 70.1,
+"t0": 68.72,
+"t1": 70.58000000000001,
 "text": "da produtividade."
 },
 {
-"t0": 70.6,
-"t1": 72.15,
+"t0": 70.85,
+"t1": 71.89,
 "text": "Nunca mais olhe para"
 },
 {
-"t0": 72.15,
-"t1": 74.7,
+"t0": 71.89,
+"t1": 73.61,
 "text": "uma semente da mesma forma!"
 }
 ]
